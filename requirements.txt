@@ -1,0 +1,16 @@
+# requirements.txt
+# Mental Health Support Chatbot - INT428
+# Install with: pip install -r requirements.txt
+
+# Core LLM API
+openai>=1.0.0
+
+# Optional: For Streamlit web UI (uncomment if using streamlit_app.py)
+# streamlit>=1.30.0
+
+# Optional: For advanced NLP preprocessing (Unit IV - NLP)
+# nltk>=3.8
+# transformers>=4.35.0
+
+# Optional: For environment variable management
+# python-dotenv>=1.0.0
